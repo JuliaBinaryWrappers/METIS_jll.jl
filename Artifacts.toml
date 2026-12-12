@@ -5,156 +5,156 @@ os = "macos"
 
     [[METIS.download]]
     sha256 = "dcc847c89bb696db1839d481576c60b4b7c58174f5f188e2a145d39a0ccfbea3"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.aarch64-apple-darwin.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.aarch64-apple-darwin.tar.gz"
 [[METIS]]
 arch = "aarch64"
-git-tree-sha1 = "011d9b646bc242edef084db26d79132aee0f528a"
+git-tree-sha1 = "3097440a9502b71dacd0ae6c8bea220e6b33fd8f"
 libc = "glibc"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "f8d59ee9840fc38d4ed6092528cd5223b11f8667c8f874474dbd692b2d5c2813"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.aarch64-linux-gnu.tar.gz"
+    sha256 = "246a8e24e38b869156fa419d5420a5848b823c6c73c9b19142a4670d29e4e932"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.aarch64-linux-gnu.tar.gz"
 [[METIS]]
 arch = "aarch64"
-git-tree-sha1 = "a73172c0a647bca76bf11d431fcfe64713fc0b26"
+git-tree-sha1 = "129d0cae40b964264fa065623e1c4fe92a521417"
 libc = "musl"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "dfd1d0f6be7aefbea6bdc822f42f770876dc4eb29f05729c6014a5c0d0a4513d"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.aarch64-linux-musl.tar.gz"
+    sha256 = "26c86954ea7ba6fc137848be78495d473e4819e9667f8afbf6edf1396f77806d"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.aarch64-linux-musl.tar.gz"
 [[METIS]]
 arch = "aarch64"
-git-tree-sha1 = "51a9de2149f75539096e8913bda329f497e529df"
+git-tree-sha1 = "7bab510d66dc67b040309c98981ff5a7edd208f2"
 os = "freebsd"
 
     [[METIS.download]]
-    sha256 = "4b690224fc88f617022ed15d512327a21be98e32b2ba257d037f06a1fae73ef5"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "cd9111dd117b307fabadfec364aa2e4f1bbc4dd3a60ffe11d1f12073a69d5a82"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.aarch64-unknown-freebsd.tar.gz"
 [[METIS]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "e6bd8f48ac7570ae776e81e5fc997a3c0f94177d"
+git-tree-sha1 = "cae747f919679c7e570ea87227b0d2793437c9dd"
 libc = "glibc"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "b374677e3d6abfa5b03a4758f963a87562894eba087a093864fa017f1392e670"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "0bab63fd668748496b2b901f59a51311f2b0d6ed2894c67561483a4234a24097"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.armv6l-linux-gnueabihf.tar.gz"
 [[METIS]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "b611bebd94f38cfd9048c9e219719b5fcfc84209"
+git-tree-sha1 = "4d67c0b0dfc1a1a3e33b6836e52a89c1396e43d3"
 libc = "musl"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "4ca962d221667c2ec2b5afb9204fad7059e47b5e00fefdc84ac891691c7fb198"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "01ff3ba5a5efecb2bbe994d9172f086e0c12ac5aa5ba5a8ca0964f07e0309b30"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.armv6l-linux-musleabihf.tar.gz"
 [[METIS]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "39f6b0262745ba55254439b67ee20144da1c4d01"
+git-tree-sha1 = "be983cff24c1c70577974d2c4861b5e13883b5af"
 libc = "glibc"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "509feed34e5cf66e778f279bb6a0e72d8ba5bccf6d2d66e7f0d685998d34332d"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "b87052395d61f333f77c279210aa49e50393afd181e2258351379affefb47076"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.armv7l-linux-gnueabihf.tar.gz"
 [[METIS]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "edb39ea10f4db00eef6bc107848f3294a193b7d6"
+git-tree-sha1 = "379619702cd587426cbfd2d69ef68b3462eaa01e"
 libc = "musl"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "e1ff619cc329ade521a256023f9eb6abfb87fc40a24d4ab655ad0962ddab0c53"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "010d0d283e8aece329487b48ba8cf5e902cdb1e96729bc0ced110803ee392202"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.armv7l-linux-musleabihf.tar.gz"
 [[METIS]]
 arch = "i686"
-git-tree-sha1 = "5de8e15fca72a330669d0520cec7ba8940735bec"
+git-tree-sha1 = "46eb7117d2d4d04138ca327992c104b8f42db876"
 libc = "glibc"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "5ed27ede5744afc78575f7da72efdfba0482de0d1d7cb8a6c9bfa0cb21982e83"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.i686-linux-gnu.tar.gz"
+    sha256 = "85ef67b20b42157f98f021a3d92f33bf1ca2ae573f3c7369dd8593fe5b7e1e43"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.i686-linux-gnu.tar.gz"
 [[METIS]]
 arch = "i686"
-git-tree-sha1 = "6a365f32f56133eb4d1b11a3dadb0f82c252a78d"
+git-tree-sha1 = "869d6edf2ffb01a284e28f43685196dbab92b04a"
 libc = "musl"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "a3cee0b95306eb67941b0f0b142623ed758b6ef6216202d87c5cb83efdd8eb90"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.i686-linux-musl.tar.gz"
+    sha256 = "15a61163bc37ce4ba561b463492f35b832d825d473801be87e2573b729d45c78"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.i686-linux-musl.tar.gz"
 [[METIS]]
 arch = "i686"
-git-tree-sha1 = "47dc70d4614f403ff8d89d4db57df7d40b59eb81"
+git-tree-sha1 = "f8ce40c5e075e9ec6a96318a739954487bb58167"
 os = "windows"
 
     [[METIS.download]]
-    sha256 = "18143ee7380ca223706d079974c9eac50f27700c5cad49307698f44e47018834"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.i686-w64-mingw32.tar.gz"
+    sha256 = "3196e24c09a0da5a44450a73a46ede53fc7b043aba7d28cee13110aec5e264ae"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.i686-w64-mingw32.tar.gz"
 [[METIS]]
 arch = "powerpc64le"
-git-tree-sha1 = "cfbc3eb1bf96560e060943e1272296db7228b158"
+git-tree-sha1 = "925abb8a36e0066d382695f0a8ca335e76785c25"
 libc = "glibc"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "8ca832ea632607000408fa892ce0c0cc76d59bc71ecae5da1e020fc4be2ac63e"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "caf91f8213fdb2a39116e7acd5c74ad93e72eb1891ceca889561cce3496f0bda"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.powerpc64le-linux-gnu.tar.gz"
 [[METIS]]
 arch = "riscv64"
-git-tree-sha1 = "4286d13220fdbad7c108036d4e4370ebd4e5e279"
+git-tree-sha1 = "c081fa79fb15d3aa0299e79427ff9e552873554a"
 libc = "glibc"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "60755243429e042fc46252da32e70eb33b5c7531f68a2cbc80e5464d33491bc9"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.riscv64-linux-gnu.tar.gz"
+    sha256 = "a7e1ab93875868515c65eae384002276da3a2274dc077104b6494d9101632c3e"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.riscv64-linux-gnu.tar.gz"
 [[METIS]]
 arch = "x86_64"
-git-tree-sha1 = "74ee2f1b7bd1c7d8831bd0efdd94ce7f307f25aa"
+git-tree-sha1 = "69b1b48b54151193863ae4e0fbb6228991837c76"
 os = "macos"
 
     [[METIS.download]]
-    sha256 = "799f81b062869a5db09d3bedc171676e5b42ccce3ad93fde1cdfa86d8fc08127"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.x86_64-apple-darwin.tar.gz"
+    sha256 = "cc37b2103c1a6d8cb8c5eb5579afd4dfd4e75344b344937b2dc5f7dea68dde84"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.x86_64-apple-darwin.tar.gz"
 [[METIS]]
 arch = "x86_64"
-git-tree-sha1 = "8d4e8dc28becf2fcf432ecbcbfafa51b580442d6"
+git-tree-sha1 = "d7efed9f23b920e9ae429322672ebffe8983b1b4"
 libc = "glibc"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "7449fced56b90c21907f0efd7a2e959bd612cc606dbb3daa7e82a5d4a2b6dc62"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.x86_64-linux-gnu.tar.gz"
+    sha256 = "b6a5cafd646071d3d97311c8839b92f5b6035b474fa9f8702ba65dad847fd989"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.x86_64-linux-gnu.tar.gz"
 [[METIS]]
 arch = "x86_64"
-git-tree-sha1 = "01f4d42c5210bd4382bc6362e5f43df772d8a1df"
+git-tree-sha1 = "9268991414c6acce284b58e48f1461e269f809e0"
 libc = "musl"
 os = "linux"
 
     [[METIS.download]]
-    sha256 = "0d57d2433d50c4bd3fc9301496329e9118269d9a52be15b8cbf40d54d08ece53"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.x86_64-linux-musl.tar.gz"
+    sha256 = "0d20c3ed76a1743c84257f6da2299c11467622970d2dfa2f65f72bfb89cb2278"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.x86_64-linux-musl.tar.gz"
 [[METIS]]
 arch = "x86_64"
-git-tree-sha1 = "2072a4beff65bbb64e1ed15bc96f2e36f8e971e8"
+git-tree-sha1 = "3a715dcf3f4bd916185eb59469b9f292326b130c"
 os = "freebsd"
 
     [[METIS.download]]
-    sha256 = "aea83a77562bf9d389d0514bde3e2324fb8dd8299cc8e59d54e184abd845c261"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "0cd580c4795568e50b77f6bc6c059e892b497023d5608792dd07e094ff1fc462"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.x86_64-unknown-freebsd.tar.gz"
 [[METIS]]
 arch = "x86_64"
-git-tree-sha1 = "b4c3bd6f0db46b48ccb4e62f7cc43ffa157c986b"
+git-tree-sha1 = "ab8efd3b808f2567078272a69cf493d9320e4431"
 os = "windows"
 
     [[METIS.download]]
-    sha256 = "755018ce43b72c247516866d914d9195be6f57cbf1167abd207f1bfbfd95dfd0"
-    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+0/METIS.v5.1.4.x86_64-w64-mingw32.tar.gz"
+    sha256 = "382b6525af9b3b086005bf078e3e4262d2537a9b85d89b829794148d3d2822f6"
+    url = "https://github.com/JuliaBinaryWrappers/METIS_jll.jl/releases/download/METIS-v5.1.4+1/METIS.v5.1.4.x86_64-w64-mingw32.tar.gz"
